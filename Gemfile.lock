@@ -73,4 +73,4 @@ DEPENDENCIES
   rubocop-rspec (~> 3.10)
 
 BUNDLED WITH
-  4.0.16
+  4.1.1
