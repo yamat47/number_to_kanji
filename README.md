@@ -45,6 +45,8 @@ bin/setup
 rake
 ```
 
+`.claude/skills/` のスキルは [yamat47/github-toolkit](https://github.com/yamat47/github-toolkit) から入れたものです。ここでは編集しません。更新は `.github/workflows/update-skills.yml` が毎月プルリクエストにします。
+
 ## ライセンス
 この gem は [MIT ライセンス](https://opensource.org/licenses/MIT) の下でオープンソースとして利用可能です。
 
