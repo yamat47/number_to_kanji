@@ -20,6 +20,7 @@ jobs:
           - '3.3'
           - '3.4'
           - '4.0'
+          - '4.1'
 
     steps:
     # github-toolkit は自分で管理しているリポジトリで、上流 action の SHA 固定と更新は toolkit 側で行う。
